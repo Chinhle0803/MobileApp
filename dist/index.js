@@ -1,0 +1,24 @@
+"use strict";
+var __importDefault = (this && this.__importDefault) || function (mod) {
+    return (mod && mod.__esModule) ? mod : { "default": mod };
+};
+Object.defineProperty(exports, "__esModule", { value: true });
+const bai01_1 = require("./bai01");
+const bai02_1 = __importDefault(require("./bai02"));
+const bai03_1 = require("./bai03");
+const bai04_1 = require("./bai04");
+const bai05_1 = require("./bai05");
+var hs1 = new bai01_1.Person('An', 40);
+var hs2 = new bai02_1.default('Nguyen', 80, 7.8);
+hs1.displayInfo();
+hs2.displayInfoStudent();
+var car1 = new bai03_1.Car('Toyota', 'Sh-541', 2021);
+car1.showCarInfo();
+var cn1 = new bai04_1.Rectangle(4, 5);
+console.log(`Chu vi: ${cn1.perimeter()}`);
+console.log(`Dien tich: ${cn1.area()}`);
+var user1 = new bai05_1.BankAccount(200000);
+user1.deposit(10000);
+user1.showBance();
+user1.withdraw(20000);
+user1.showBance();
